@@ -21,7 +21,7 @@ export const textToSpeech = {
     const response = await sarvamClient.textToSpeech.convert({
       text: text,
       target_language_code: "en-IN",
-      speaker: "ritu",
+      speaker: "suhani",
       pace: 1.0,
       model: "bulbul:v3"
     });

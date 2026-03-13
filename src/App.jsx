@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
-import { speechRecognition } from '../services/speechRecognition';
-import { llm } from '../services/llm';
-import { textToSpeech } from '../services/textToSpeech';
+import { speechRecognition } from './services/speechRecognition';
+import { llm } from './services/llm';
+import { textToSpeech } from './services/textToSpeech';
 import './App.css';
 
 function App() {

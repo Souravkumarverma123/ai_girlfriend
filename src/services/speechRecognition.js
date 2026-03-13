@@ -22,6 +22,10 @@ class SpeechService {
       this.init();
     }
 
+    if (this.isListening) {
+      this.stop();
+    }
+
     this.recognition.onresult = (event) => {
       const results = Array.from(event.results);
       
@@ -44,7 +48,10 @@ class SpeechService {
 
     this.recognition.onerror = (event) => {
       this.isListening = false;
-      onError(event.error);
+      if (event.error !== 'no-speech') {
+        onError(event.error);
+      }
+      onEnd();
     };
 
     this.recognition.start();
